@@ -245,6 +245,11 @@ details.q p{margin-top:10px;color:var(--ink-2);max-width:68ch}
 
 
 .leaders .item p{font-size:.95rem}
+.leader-link{text-decoration:none}.leader-link:hover{text-decoration:underline;text-decoration-color:var(--red)}
+.grid4.leaders{grid-template-columns:repeat(5,minmax(0,1fr));gap:40px 28px}
+@media (max-width:1000px){.grid4.leaders{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:600px){.grid4.leaders{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:400px){.grid4.leaders{grid-template-columns:1fr}}
 .tablewrap{overflow-x:auto}
 .compare{width:100%;min-width:560px;border-collapse:collapse;font-size:1rem}
 .compare th,.compare td{padding:18px 20px;text-align:left;vertical-align:top;border-bottom:1px solid var(--rule)}
@@ -642,10 +647,11 @@ body[data-view="international"] .mark .intl-logo,body[data-view="international-p
     <div class="wrap">
       <div class="head"><p class="eyebrow">Meet the people who lead</p><h2>Our leadership</h2></div>
       <div class="grid4 leaders">
-        <div class="item"><h3><a href="/leadership/#michael-bossart" style="color:inherit">Michael Bossart</a></h3><p>Broker of Record, named <a href="https://houstonagentmagazine.com/2019/10/09/2019-managing-broker-year-michael-bossart-keller-williams-memorial/" style="color:inherit;text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:3px">Managing Broker of the Year</a> by Houston Agent Magazine</p></div>
-        <div class="item"><h3><a href="/leadership/#roger-aad" style="color:inherit">Roger Aad</a></h3><p>President and Team Leader</p></div>
-        <div class="item"><h3><a href="/leadership/#brandon-lara" style="color:inherit">Brandon Lara</a></h3><p>Assistant Team Leader</p></div>
-        <div class="item"><h3><a href="/leadership/#jen-tran" style="color:inherit">Jen Tran</a></h3><p>Luxury Division Chair</p></div>
+        <div class="item"><h3><a class="leader-link" href="/leadership/#michael-bossart" style="color:inherit">Michael Bossart</a></h3><p>Broker of Record, named <a href="https://houstonagentmagazine.com/2019/10/09/2019-managing-broker-year-michael-bossart-keller-williams-memorial/" style="color:inherit;text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:3px">Managing Broker of the Year</a> by Houston Agent Magazine</p></div>
+        <div class="item"><h3><a class="leader-link" href="/leadership/#roger-aad" style="color:inherit">Roger Aad</a></h3><p>President and Team Leader</p></div>
+        <div class="item"><h3><a class="leader-link" href="/leadership/#brandon-lara" style="color:inherit">Brandon Lara</a></h3><p>Assistant Team Leader</p></div>
+        <div class="item"><h3><a class="leader-link" href="/leadership/#jen-tran" style="color:inherit">Jen Tran</a></h3><p>Luxury Division Chair</p></div>
+        <div class="item"><h3><a class="leader-link" href="/leadership/#patricia-uebe" style="color:inherit">Patricia Uebe</a></h3><p>International Division Chair</p></div>
       </div>
       <p style="text-align:center;margin-top:36px"><a class="textlink" href="/leadership/">Meet our leadership team</a></p>
     </div>
