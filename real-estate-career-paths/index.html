@@ -75,6 +75,7 @@ main>section:not(.photo):not(.dark)+section:not(.photo):not(.dark){background-im
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bar)}
 .bar .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;padding-block:16px}
 .bar nav{display:flex;gap:6px 26px;flex-wrap:wrap}
+@media (min-width:761px){.bar nav.l{display:grid;grid-template-columns:repeat(3,max-content);gap:6px 26px;align-content:center}}
 .bar nav.r{justify-content:flex-end}
 .bar a{text-decoration:none;font-size:.76rem;letter-spacing:.2em;text-transform:uppercase;color:var(--on-bar-2);padding-block:3px;border-bottom:1px solid transparent}
 .bar a[aria-current="page"]{color:var(--on-bar);border-bottom-color:var(--red)}
